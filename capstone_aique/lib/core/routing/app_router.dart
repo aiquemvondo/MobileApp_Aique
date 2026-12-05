@@ -7,8 +7,10 @@ import '../../features/users/screens/register_screen.dart';
 import '../../features/users/screens/forgot_password_screen.dart';
 
 import '../../features/reminders/screens/reminder_list_screen.dart';
+import '../../features/photos/screens/photo_screen.dart';
 
 import '../widgets/temporary_screen.dart';
+import '../../features/maps/screens/map_screen.dart';
 
 class AppRouter {
   AppRouter._();
@@ -53,43 +55,31 @@ class AppRouter {
           builder: (context, state) =>
               const Scaffold(body: Center(child: CircularProgressIndicator())),
         ),
-
         GoRoute(
           path: '/login',
           builder: (context, state) => const LoginScreen(),
         ),
-
         GoRoute(
           path: '/register',
           builder: (context, state) => const RegisterScreen(),
         ),
-
         GoRoute(
           path: '/forgot-password',
           builder: (context, state) => const ForgotPasswordScreen(),
         ),
-
         GoRoute(
           path: '/home',
           builder: (context, state) => const ReminderListScreen(),
         ),
-
         GoRoute(
           path: '/reminders',
           builder: (context, state) => const ReminderListScreen(),
         ),
-
-        GoRoute(
-          path: '/maps',
-          builder: (context, state) => const TemporaryScreen(title: 'Maps'),
-        ),
-
+        GoRoute(path: '/maps', builder: (context, state) => const MapScreen()),
         GoRoute(
           path: '/photos',
-          builder: (context, state) =>
-              const TemporaryScreen(title: 'Saved places'),
+          builder: (context, state) => const PhotoScreen(),
         ),
-
         GoRoute(
           path: '/profile',
           builder: (context, state) =>

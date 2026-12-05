@@ -47,6 +47,13 @@ dependencies:
   table_calendar: ^3.3.0
   flutter_local_notifications: ^23.0.4
   timezone: ^0.11.2
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  geolocator: ^14.0.1
+  geocoding: ^5.0.1
+  image_picker: ^1.2.4
+  shared_preferences: ^2.5.6
+  http: ^1.6.0
 
 dev_dependencies:
   flutter_test:

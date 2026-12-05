@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1018352601022",
+    "project_id": "gotyoucovered-18a6a",
+    "storage_bucket": "gotyoucovered-18a6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018352601022:android:1a7226cd97a6c1e0af9bef",
+        "android_client_info": {
+          "package_name": "com.example.capstone_aique"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp08WV4FNgXUblOHl7i_yQBJGiAzCA9vo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
